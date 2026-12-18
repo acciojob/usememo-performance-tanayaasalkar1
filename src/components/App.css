@@ -1,0 +1,43 @@
+
+.app.light {
+  background-color: white;
+  color: black;
+}
+
+.app.dark {
+  background-color: #222;
+  color: white;
+}
+
+.app.dark .todo {
+  background-color: #444;
+  color: white;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ddd;
+}
+
+button:hover {
+  background: #bdbdbd;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  margin: 10px 0;
+  background: white;
+  border-radius: 8px;
+}
